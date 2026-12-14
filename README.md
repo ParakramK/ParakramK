@@ -1,18 +1,18 @@
 <h1 align="center">Hi 👋, I'm Parakram</h1>
-<h3 align="center">An undergraduate student from Nepal</h3>
-<br>
+<h3 align="center">Backend Developer | Python, Go & AI</h3>
+
+<p align="center">
+  Building backend systems, integrating software, and experimenting with practical AI applications.
+</p>
+
 <div align="center">
   <img
     src="https://github.githubassets.com/assets/mona-loading-dimmed-5da225352fd7.gif"
-    alt="loading"
-    width="400"
-    height="400"
+    alt="Mona loading"
+    width="200"
   />
 
-
-
-  
- ⚡ Fun fact **I've got 99 problems, but my code ain't one. (Okay, maybe it's like 98 problems...)**
+  <p>⚡ <strong>Fun fact:</strong> I've got 99 problems, but my code ain't one. (Okay, maybe it's like 98 problems...)</p>
 </div>
 <h3 align="left">Connect with me:</h3>
 <p align="left">
