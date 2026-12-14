@@ -21,8 +21,8 @@
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="center">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=arch,debian,git,python,github,docker,c,cpp,html,css,js,bootstrap,vscode,php,phpstorm,go,mongodb,mysql,sqlite,postgres&perline=5" />
+  <a href="https://skillicons.dev/">
+    <img src="https://skillicons.dev/icons?i=arch,debian,git,python,github,docker,c,cpp,html,css,js,bootstrap,vscode,php,phpstorm,go,mongodb,mysql,sqlite,postgres&perline=5" />
   </a>
 </p>
 
