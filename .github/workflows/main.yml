@@ -2,7 +2,9 @@ name: GitHub-Profile-Summary-Cards
 
 on:
   create:
-  # push:
+  push:
+    paths:
+      - ".github/workflows/main.yml"
   schedule:
     - cron: "0 0 5 * *"
   workflow_dispatch:
@@ -24,6 +26,7 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           UTC_OFFSET: 5.45
           AUTO_PUSH: false
+          THEME: algolia
 
       - name: Commit generated cards
         run: |
